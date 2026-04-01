@@ -1,0 +1,8 @@
+POST http://localhost:8080/api/transfers
+Content-Type: application/json
+
+{
+  "fromAccountNumber": "PL123456789",
+  "toAccountNumber": "PL987654321",
+  "amount": 100.50
+}
